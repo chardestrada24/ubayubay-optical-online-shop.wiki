@@ -1,5 +1,3 @@
-Welcome to the ubayubay-optical-online-shop wiki!
-
-Wordpress Login:
-ubay_admin
-ubay_admin123
+# Wordpress Login:
+> * username: ubay_admin
+> * password: ubay_admin123
